@@ -6,3 +6,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y = -500
 	move_and_slide()
 	
+
+
+func _area_entered(area: Area2D) -> void:
+	Globals.die()
