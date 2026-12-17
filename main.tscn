@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cqow47bch5ocs"]
+
+[ext_resource type="Script" uid="uid://bs2qeucwtife5" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://b3hbk2nyuh1de" path="res://santa.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://de6kbsug6wckw" path="res://ice.tscn" id="3_h2yge"]
+
+[node name="Node2D" type="Node2D" unique_id=345062346]
+script = ExtResource("1_0xm2m")
+
+[node name="Node2D" parent="." unique_id=1220773017 instance=ExtResource("2_h2yge")]
+
+[node name="Node2D2" parent="." unique_id=2130216364 instance=ExtResource("3_h2yge")]
+position = Vector2(1108, 641)
