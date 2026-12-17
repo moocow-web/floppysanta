@@ -2,12 +2,20 @@
 
 [ext_resource type="Script" uid="uid://bs2qeucwtife5" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://b3hbk2nyuh1de" path="res://santa.tscn" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://bfar1gecnir2x" path="res://Drawing.sketchpad.jpeg" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://de6kbsug6wckw" path="res://ice.tscn" id="3_h2yge"]
 
 [node name="Node2D" type="Node2D" unique_id=345062346]
 script = ExtResource("1_0xm2m")
 
 [node name="Node2D" parent="." unique_id=1220773017 instance=ExtResource("2_h2yge")]
+position = Vector2(164, 29)
 
 [node name="Node2D2" parent="." unique_id=2130216364 instance=ExtResource("3_h2yge")]
 position = Vector2(1108, 641)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1096424595]
+z_index = -3
+position = Vector2(572.01794, 321.24127)
+scale = Vector2(0.60292244, 0.62356347)
+texture = ExtResource("3_1bvp3")

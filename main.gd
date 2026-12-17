@@ -20,5 +20,4 @@ func ice() -> void:
 		ice2.position.x = 1200
 		ice2.move = -1 * Globals.speed
 		ice2.position.y = 660
-		print(ice2.position)
 		add_child(ice2)

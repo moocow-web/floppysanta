@@ -1,19 +1,35 @@
 [gd_scene format=3 uid="uid://cvkvtb25je5tc"]
 
+[ext_resource type="Script" uid="uid://uusxfhw2epny" path="res://button.gd" id="1_ouk20"]
+[ext_resource type="Script" uid="uid://beybblgg6wr8m" path="res://button_2.gd" id="2_mae5d"]
+[ext_resource type="Script" uid="uid://dxneod2eiyadh" path="res://rich_text_label.gd" id="3_mae5d"]
+
 [node name="Node2D" type="Node2D" unique_id=176448390]
 
 [node name="Button" type="Button" parent="." unique_id=628562199]
-offset_left = 89.0
-offset_top = 363.0
-offset_right = 1102.0
-offset_bottom = 596.0
+offset_left = 73.0
+offset_top = 361.0
+offset_right = 1086.0
+offset_bottom = 594.0
 theme_override_font_sizes/font_size = 78
 text = "normal (boring mode)"
+script = ExtResource("1_ouk20")
 
 [node name="Button2" type="Button" parent="." unique_id=287750629]
-offset_left = 89.0
-offset_top = 97.0
-offset_right = 1102.0
-offset_bottom = 330.0
+offset_left = 38.0
+offset_top = 107.0
+offset_right = 1121.0
+offset_bottom = 340.0
 theme_override_font_sizes/font_size = 78
-text = "expert (fun mode)"
+text = "expert (fun mode + x2 score)"
+script = ExtResource("2_mae5d")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=386798111]
+offset_right = 435.0
+offset_bottom = 93.0
+theme_override_font_sizes/normal_font_size = 31
+text = "score will be here when u play"
+script = ExtResource("3_mae5d")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]

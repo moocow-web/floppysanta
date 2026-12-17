@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://de6kbsug6wckw"]
 
 [ext_resource type="Script" uid="uid://cfl08q810a7nv" path="res://ice.gd" id="1_lryxu"]
-[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="2_3inoc"]
+[ext_resource type="Texture2D" uid="uid://42q21ntuloud" path="res://Drawing-3.sketchpad.png" id="2_lryxu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jxeih"]
 size = Vector2(81, 291)
@@ -17,5 +17,5 @@ shape = SubResource("RectangleShape2D_jxeih")
 
 [node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=869146964]
 position = Vector2(9.536743e-07, -143.25)
-scale = Vector2(0.625, 2.2617188)
-texture = ExtResource("2_3inoc")
+scale = Vector2(0.63915956, 0.59359527)
+texture = ExtResource("2_lryxu")
